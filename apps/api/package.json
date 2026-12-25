@@ -9,14 +9,14 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.11",
+    "@hono/node-server": "^2.1.13",
     "@nusa/db": "*",
     "@nusa/shared": "*",
     "hono": "^4.13.21"
   },
   "devDependencies": {
-    "@types/node": "^26.6.7",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }

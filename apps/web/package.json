@@ -11,12 +11,12 @@
     "preview": "astro preview --port 4321"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.14",
+    "@astrojs/node": "^11.2.2",
     "@nusa/shared": "*",
     "astro": "^7.4.13",
     "leaflet": "^1.9.4"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
